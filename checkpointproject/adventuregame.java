@@ -39,7 +39,6 @@ public class adventuregame {
         }else {
             System.out.println("Please make a selection to continue.");
         }
-
         scanner.close();
     }
 }
